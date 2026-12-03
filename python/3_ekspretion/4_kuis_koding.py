@@ -15,7 +15,3 @@ dico = 750000
 # TODO: Silakan buat kode Anda di bawah ini.
 total_harga = dico - (dico * 0.10)
 print(total_harga)
-
-x= 1960
-y = 901
-print(x % y)
